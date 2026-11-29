@@ -1,1 +1,667 @@
+<!DOCTYPE html><html lang="en"><head>  <meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Kassandra's Dubai Chewy Cookies ✨</title>
 
+<!-- GOOGLE FONTS -->  <link rel="preconnect" href="https://fonts.googleapis.com">  
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">  <!-- CSS DESIGN -->  <style>  
+    * {  
+        box-sizing: border-box;  
+    }  
+  
+    body {  
+        margin: 0;  
+        padding: 0 0 85px;  
+        background-color: #fff0f5;  
+        font-family: 'Quicksand', sans-serif;  
+    }  
+  
+    .slide {  
+        display: none;  
+        min-height: 75vh;  
+        animation: fadeIn 0.4s ease;  
+    }  
+  
+    .slide.active {  
+        display: block;  
+    }  
+  
+    @keyframes fadeIn {  
+        from {  
+            opacity: 0;  
+            transform: translateY(10px);  
+        }  
+  
+        to {  
+            opacity: 1;  
+            transform: translateY(0);  
+        }  
+    }  
+  
+    .container {  
+        max-width: 900px;  
+        margin: 30px auto;  
+        padding: 0 20px;  
+    }  
+  
+    .product-grid {  
+        display: grid;  
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));  
+        gap: 20px;  
+    }  
+  
+    .product-card {  
+        background: white;  
+        border: 3px solid #ffb6c1;  
+        border-radius: 20px;  
+        overflow: hidden;  
+    }  
+  
+    .product-card img {  
+        width: 100%;  
+        height: 180px;  
+        object-fit: cover;  
+    }  
+  
+    .product-info {  
+        padding: 15px;  
+    }  
+  
+    .product-info h3 {  
+        color: #ba55d3;  
+    }  
+  
+    .price {  
+        color: #ff69b4 !important;  
+    }  
+  
+    .pink-button {  
+        display: block;  
+        width: 100%;  
+        background: #ff69b4;  
+        color: white;  
+        border: none;  
+        padding: 12px;  
+        border-radius: 12px;  
+        font-weight: bold;  
+        text-decoration: none;  
+        text-align: center;  
+        cursor: pointer;  
+    }  
+  
+    .pink-button:hover {  
+        background: #db4b95;  
+    }  
+  
+    .form-input {  
+        width: 100%;  
+        padding: 12px;  
+        margin: 10px 0 20px;  
+        border: 2px solid #ffb6c1;  
+        border-radius: 10px;  
+font-family: 'Quicksand', sans-serif;  
+        font-size: 14px;  
+    }  
+  
+    .bottom-nav {  
+        position: fixed;  
+        bottom: 0;  
+        left: 0;  
+        width: 100%;  
+        background: #dda0dd;  
+        padding: 10px 0;  
+        display: flex;  
+        justify-content: space-around;  
+        align-items: center;  
+        border-top: 4px solid #ba55d3;  
+        box-shadow: 0 -3px 10px rgba(0,0,0,0.15);  
+        z-index: 999;  
+    }  
+  
+    .bottom-nav button {  
+        flex: 1;  
+        background: transparent;  
+        border: none;  
+        color: white;  
+        font-family: 'Quicksand', sans-serif;  
+        font-size: 11px;  
+        font-weight: bold;  
+        cursor: pointer;  
+        padding: 5px 2px;  
+    }  
+  
+    .bottom-nav button.active {  
+        color: #7b2b91;  
+    }  
+  
+    .footer {  
+        background: #ffb6c1;  
+        color: white;  
+        text-align: center;  
+        padding: 18px;  
+        margin-top: 30px;  
+    }  
+  
+    @media (max-width: 480px) {  
+        .hero-title {  
+            font-size: 36px !important;  
+        }  
+  
+        .bottom-nav button {  
+            font-size: 10px;  
+        }  
+    }  
+</style>  </head><body><!-- HOME SLIDE -->  
+<section id="home" class="slide active">  <!-- BANNER -->  
+<div style="background-color: #ffb6c1; color: white; padding: 50px 20px; text-align: center; border-bottom: 6px dashed #ff69b4; position: relative;">  
+
+    <span style="position: absolute; left: 20px; top: 20px; font-size: 26px;">🌸</span>  
+    <span style="position: absolute; right: 20px; top: 20px; font-size: 26px;">🍪</span>  
+
+    <h1 class="hero-title" style="margin: 0; font-size: 52px; font-family: 'Great Vibes', cursive; font-weight: normal;">  
+        🧸 Kassandra's Cookie Corner ✨  
+    </h1>  
+
+    <p style="font-size: 16px; font-weight: bold;">  
+        🛒 Premium Dubai-Style Chewy Cookies  
+    </p>  
+
+</div>  
+
+<!-- ANNOUNCEMENT -->  
+<div style="background-color: #dda0dd; padding: 12px; text-align: center; border-bottom: 3px solid #ba55d3; color: white; font-weight: bold; font-size: 13px;">  
+    ✨ Grade 10 - TVL - ICT (Aguinaldo) Performance Task Store Project ✨  
+</div>  
+
+<!-- WELCOME -->  
+<div class="container" style="text-align: center;">  
+
+    <h2 style="color: #ba55d3;">  
+        Welcome to Kassandra's Cookie Corner! 💗  
+    </h2>  
+
+    <p style="color: #6b5b63; line-height: 1.8;">  
+        Discover our delicious Dubai-style chewy cookies!  
+        Choose your favorite flavor and enjoy every sweet bite.  
+    </p>  
+
+    <p style="font-size: 50px;">🍪 🧸 🍓 🍵</p>  
+
+    <button class="pink-button" style="max-width: 250px; margin: auto;" onclick="showSlide('cookies')">  
+        Explore Our Cookies 🍪  
+    </button>  
+
+</div>
+
+</section>  <!-- COOKIES SLIDE -->  <section id="cookies" class="slide">  <div class="container">  
+
+    <h2 style="color: #ff69b4; font-size: 24px; border-bottom: 3px solid #ffb6c1; padding-bottom: 8px;">  
+        🛍️ Available Menu Items  
+    </h2>  
+      <div class="product-grid">  
+
+        <!-- PRODUCT 1 -->  
+        <div class="product-card">  
+            <img src="matcha.jpg" alt="Matcha Dubai Cookie">  
+
+            <div class="product-info">  
+                <h3>Matcha Dubai Cookie</h3>  
+                <h3 class="price">₱85.00</h3>  
+
+                <p>Uji matcha cookie dough with crispy toasted kataifi, pistachio spread, and premium white chocolate.</p>  
+
+                <button class="pink-button" onclick="selectCookie('Matcha Dubai Cookie - ₱85')">  
+                    Add to Cart 🛒  
+                </button>  
+            </div>  
+        </div>  
+
+        <!-- PRODUCT 2 -->  
+        <div class="product-card">  
+            <img src="pistachio.jpg" alt="Classic Pistachio Dubai">  
+
+            <div class="product-info">  
+                <h3>Classic Pistachio Dubai</h3>  
+                <h3 class="price">₱95.00</h3>  
+
+                <p>The original viral sensation! Rich brown butter paste, heavy crunchy kataifi, and premium milk chocolate coat.</p>  
+
+                <button class="pink-button" onclick="selectCookie('Classic Pistachio Dubai - ₱95')">  
+                    Add to Cart 🛒  
+                </button>  
+            </div>  
+        </div>  
+
+        <!-- PRODUCT 3 -->  
+        <div class="product-card">  
+            <img src="strawberry.jpg" alt="Strawberry Cream Dubai">  
+
+            <div class="product-info">  
+                <h3>Strawberry Cream Dubai</h3>  
+                <h3 class="price">₱80.00</h3>  
+
+                <p>Sweet strawberry-infused base dough stuffed with rich tangy fruit mix and crunchy kataifi textures.</p>  
+
+                <button class="pink-button" onclick="selectCookie('Strawberry Cream Dubai - ₱80')">  
+                    Add to Cart 🛒  
+                </button>  
+            </div>  
+        </div>  
+
+        <!-- PRODUCT 4 -->  
+        <div class="product-card">  
+            <img src="melon cake.jpg" alt="Sweet Melon Dubai">  
+
+            <div class="product-info">  
+                <h3>Sweet Melon Dubai</h3>  
+                <h3 class="price">₱80.00</h3>  
+
+                <p>Refreshing premium melon dough base carrying our signature crunchy texture fill and white chocolate.</p>  
+
+                <button class="pink-button" onclick="selectCookie('Sweet Melon Dubai - ₱80')">  
+                    Add to Cart 🛒  
+                </button>  
+            </div>  
+        </div>  
+
+        <!-- PRODUCT 5 -->  
+        <div class="product-card">  
+            <img src="cream-o.jpg" alt="Cream O Chocolate Dubai">  
+
+            <div class="product-info">  
+                <h3>Cream O Chocolate Dubai</h3>  
+                <h3 class="price">₱75.00</h3>  
+
+                <p>Deep cocoa dough core mixed with crushed Cream O cookies, flowing dark chocolate sauce, and crisp kataifi.</p>  
+
+                <button class="pink-button" onclick="selectCookie('Cream O Chocolate Dubai - ₱75')">  
+                    Add to Cart 🛒  
+                </button>  
+            </div>  
+        </div>  
+
+    </div>  
+
+</div>
+
+</section>  <!-- ORDER SLIDE -->  <section id="order" class="slide">  <div class="container" style="max-width: 600px;">  
+
+    <div style="background-color: white; padding: 20px; border-radius: 20px; border: 3px solid #ffb6c1;">  
+
+        <h2 style="color: #ff69b4; text-align: center;">  
+            🛒 Customer Checkout  
+        </h2>  
+
+        <p style="text-align: center; color: #6b5b63;">  
+            Please fill out your order details below.  
+        </p>  
+
+        <form id="checkoutForm">  
+
+            <label><strong>Full Name:</strong></label>  
+            <input type="text" name="customer_name" class="form-input" placeholder="Enter your full name" required>  
+
+            <label><strong>Contact Number:</strong></label>  
+            <input type="tel" name="contact_number" class="form-input" placeholder="Enter your contact number" required>  
+
+            <label><strong>Delivery Address:</strong></label>  
+            <textarea name="delivery_address" class="form-input" placeholder="Enter your complete delivery address" style="height: 80px;" required></textarea>  
+
+            <label><strong>Choose Your Cookie:</strong></label>  
+
+            <select id="cookieFlavor" name="cookie_flavor" class="form-input" required>  
+                <option value="">-- Select Cookie Flavor --</option>  
+                <option>Matcha Dubai Cookie - ₱85</option>  
+                <option>Classic Pistachio Dubai - ₱95</option>  
+                <option>Strawberry Cream Dubai - ₱80</option>  
+                <option>Sweet Melon Dubai - ₱80</option>  
+                <option>Cream O Chocolate Dubai - ₱75</option>  
+            </select>  
+
+            <label><strong>Quantity:</strong></label>  
+            <input type="number" name="quantity" min="1" value="1" class="form-input" required>  
+
+            <label><strong>Payment Method:</strong></label>  
+          
+            <select name="payment_method" class="form-input" required>  
+                <option value="">-- Select Payment Method --</option>  
+                <option>Cash on Delivery (COD)</option>  
+                <option>GCash</option>  
+            </select>  
+
+            <button type="submit" class="pink-button">  
+                💗 Place Order  
+            </button>  
+
+        </form>  
+
+        <p id="orderMessage" style="text-align: center; color: #ba55d3; font-weight: bold; margin-top: 15px;"></p>  
+
+    </div>  
+
+</div>
+
+</section> 
+    
+  
+<!-- ABOUT ME SLIDE -->
+<section id="about" class="slide">
+
+    <div class="container">
+
+        <div style="
+            background:white;
+            border-radius:20px;
+            border:3px solid #ffb6c1;
+            overflow:hidden;
+            box-shadow:0 4px 12px rgba(0,0,0,0.08);
+        ">
+
+            <!-- FACEBOOK STYLE COVER PHOTO -->
+            <div style="
+                width:100%;
+                height:200px;
+                background-image:url('family.jpg');
+                background-size:cover;
+                background-position:center;
+                background-color:#ffb6c1;
+            ">
+            </div>
+
+            <!-- PROFILE PICTURE -->
+            <div style="
+                text-align:center;
+                margin-top:-85px;
+                position:relative;
+            ">
+
+                <img src="kassandra.jpg"
+                     alt="Kassandra Shayne Macalla"
+                     style="
+                        width:160px;
+                        height:160px;
+                        object-fit:cover;
+                        border-radius:50%;
+                        border:6px solid white;
+                        box-shadow:0 3px 10px rgba(0,0,0,0.15);
+                     ">
+
+            </div>
+
+            <!-- PROFILE DETAILS -->
+            <div style="text-align:center; padding:10px 20px 20px;">
+
+                <h2 style="color:#ba55d3; margin:5px 0;">
+                    Kassandra Shayne Macalla
+                </h2>
+
+                <p style="color:#ff69b4; font-weight:bold;">
+                    Owner & Baker of Kassandra's Cookie Corner 🍪
+                </p>
+
+                <p style="color:#6b5b63; font-size:14px;">
+                    🌸 Dream Big, Bake Sweet, Spread Happiness 💗
+                </p>
+
+            </div>
+
+            <hr style="border:1px solid #ffe0e9;">
+
+            <!-- MY STORY -->
+            <div style="padding:20px 25px;">
+
+                <h3 style="color:#ba55d3;">💗 My Story</h3>
+
+                <p style="color:#6b5b63; line-height:1.9; text-align:justify;">
+                    Hello! My name is Kassandra Shayne Macalla, and I am the person behind Kassandra's Cookie Corner. I decided to start this small cookie business because I wanted to turn my interest in baking into something meaningful.
+                </p>
+
+                <p style="color:#6b5b63; line-height:1.9; text-align:justify;">
+                    One of my biggest motivations is my family, especially my mama. I want to help her with our daily expenses and support our family in my own little way. I know that starting a small business is not always easy, but I believe that even small efforts can make a difference.
+                </p>
+
+                <!-- WHY DUBAI COOKIES -->
+                <h3 style="color:#ba55d3;">🍪 Why Dubai Cookies?</h3>
+
+                <p style="color:#6b5b63; line-height:1.9; text-align:justify;">
+                    I became interested in Dubai-style cookies because of their unique flavors, rich fillings, and chewy texture. I find them interesting and enjoyable, which inspired me to explore baking and create my own cookie corner.
+                </p>
+                
+                <p style="color:#6b5b63; line-height:1.9; text-align:justify;">
+                    What started as a hobby and personal interest became an idea that I wanted to develop into a small business. Through Kassandra's Cookie Corner, I hope to share delicious cookies while learning new skills and gaining experience as a young entrepreneur.
+                </p>
+
+                <!-- MY MISSION -->
+                <h3 style="color:#ba55d3;">🌷 My Mission</h3>
+
+                <p style="color:#6b5b63; line-height:1.9; text-align:justify;">
+                    My mission is to provide delicious and enjoyable cookies that can make people happy. More than just selling cookies, I want this small business to become an opportunity for me to help my family, improve my skills, and work toward my dreams.
+                </p>
+
+                <!-- REMINDER -->
+                <div style="
+                    background:#fff0f5;
+                    padding:18px;
+                    border-radius:15px;
+                    margin-top:20px;
+                    text-align:center;
+                ">
+
+                    <h3 style="color:#ba55d3;">
+                        ✨ A Little Reminder
+                    </h3>
+
+                    <p style="color:#6b5b63; line-height:1.8;">
+                        Every big dream starts with a small step. For me, that small step is Kassandra's Cookie Corner. 💗
+                    </p>
+
+                    <p style="font-size:35px;">
+                        🧸 🍪 🌸 💗
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    
+    
+    <!-- CUSTOMER REVIEWS SLIDE -->
+<section id="reviews" class="slide">
+
+    <div class="container">
+
+        <h2 style="color:#ba55d3; text-align:center; font-size:28px;">
+            💗 What Our Customers Say
+        </h2>
+
+        <p style="text-align:center; color:#6b5b63;">
+            Sweet treats, happy hearts! Read our customer reviews. 🍪
+        </p>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px;">
+
+            <div style="background:white; padding:20px; border:3px solid #ffb6c1; border-radius:20px;">
+                <div style="color:#ffc107; font-size:22px;">★★★★★</div>
+                <h3 style="color:#ba55d3;">Angela M.</h3>
+                <p style="color:#6b5b63; line-height:1.7;">
+                    "The cookies are so delicious! They're soft, chewy, and full of flavor. Definitely worth trying!"
+                </p>
+                <p style="color:#ff69b4;">💗 Happy Customer</p>
+            </div>
+
+            <div style="background:white; padding:20px; border:3px solid #ffb6c1; border-radius:20px;">
+                <div style="color:#ffc107; font-size:22px;">★★★★★</div>
+                <h3 style="color:#ba55d3;">Sofia R.</h3>
+                <p style="color:#6b5b63; line-height:1.7;">
+                    "I love the Matcha Dubai Cookie! The combination of matcha and pistachio is perfect!"
+                </p>
+                <p style="color:#ff69b4;">💗 Happy Customer</p>
+            </div>
+
+            <div style="background:white; padding:20px; border:3px solid #ffb6c1; border-radius:20px;">
+                <div style="color:#ffc107; font-size:22px;">★★★★★</div>
+                <h3 style="color:#ba55d3;">Mika L.</h3>
+                <p style="color:#6b5b63; line-height:1.7;">
+                    "Super yummy! The cookies look lovely and taste amazing. I would definitely recommend them!"
+                </p>
+                <p style="color:#ff69b4;">💗 Happy Customer</p>
+            </div>
+
+            <div style="background:white; padding:20px; border:3px solid #ffb6c1; border-radius:20px;">
+                <div style="color:#ffc107; font-size:22px;">★★★★★</div>
+                <h3 style="color:#ba55d3;">Chloe D.</h3>
+                <p style="color:#6b5b63; line-height:1.7;">
+                    "My favorite is the Classic Pistachio Dubai! The filling is rich and crunchy. Absolutely delicious!"
+                </p>
+                <p style="color:#ff69b4;">💗 Happy Customer</p>
+            </div>
+
+        </div>
+
+        <p style="text-align:center; color:#ba55d3; font-size:25px; margin-top:25px;">
+            🌸 Thank you for supporting our small business! 🌸
+        </p>
+
+    </div>
+
+</section>
+    
+    <!-- CONTACT SLIDE -->  <section id="contact" class="slide">  <div class="container">  
+
+    <div style="background-color: white; padding: 25px; border-radius: 20px; border: 3px solid #ffb6c1; text-align: center;">  
+
+        <h2 style="color: #ff69b4;">  
+            💌 Contact Us  
+        </h2>  
+
+        <p><strong>👩‍🍳 Owner:</strong><br>  
+            Kassandra Shayne Macalla  
+        </p>  
+
+        <p><strong>📘 Facebook:</strong><br>  
+            Kassandra Shayne Macalla  
+        </p>  
+
+        <p><strong>📞 Contact Number:</strong><br>  
+            <a href="tel:09478591459">  
+                09478591459  
+            </a>  
+        </p>  
+
+        <p><strong>📍 Business Address:</strong><br>  
+            Blk 46 Lot 4, Disiplina St.,  
+            Pagsinag Place East,  
+            Sabang, Naic, Cavite  
+        </p>  
+
+        <p>Thank you for visiting Kassandra's Cookie Corner! 💗</p>  
+
+        <p style="font-size: 40px;">  
+            🌸 🍪 💌  
+        </p>  
+
+    </div>  
+
+</div>
+
+</section>  <!-- FOOTER -->  <footer class="footer">  <p style="font-weight: bold;">  
+    🧸 Kassandra's Cookie Corner ✨  
+</p>  
+
+<p style="font-size: 12px;">  
+    © 2026 All Rights Reserved.  
+</p>  
+
+<p style="font-size: 12px;">  
+    Made with 💗 by Kassandra Shayne Macalla  
+</p>
+
+</footer>  <!-- BOTTOM NAVIGATION -->  <nav class="bottom-nav">  <button class="active" onclick="showSlide('home', this)">  
+    🏠<br>HOME  
+</button>  
+
+<button onclick="showSlide('cookies', this)">  
+    🍪<br>COOKIES  
+</button>  
+
+<button onclick="showSlide('order', this)">  
+    🛒<br>ORDER  
+</button>  
+
+<button onclick="showSlide('about', this)">  
+    🌸<br>ABOUT  
+</button>  
+
+<button onclick="showSlide('contact', this)">  
+    💌<br>CONTACT  
+    
+    <button onclick="showSlide('reviews', this)">
+    ⭐<br>REVIEWS
+</button>
+</button>
+
+</nav>  <!-- JAVASCRIPT -->  <script>  
+  
+    function showSlide(slideId, clickedButton) {  
+  
+        const slides = document.querySelectorAll('.slide');  
+  
+        slides.forEach(function(slide) {  
+            slide.classList.remove('active');  
+        });  
+  
+        document.getElementById(slideId).classList.add('active');  
+  
+        const navButtons = document.querySelectorAll('.bottom-nav button');  
+  
+        navButtons.forEach(function(button) {  
+            button.classList.remove('active');  
+        });  
+  
+        if (clickedButton) {  
+            clickedButton.classList.add('active');  
+        } else {  
+            navButtons.forEach(function(button) {  
+                if (button.textContent.toLowerCase().includes(slideId)) {  
+                    button.classList.add('active');  
+                }  
+            });  
+        }  
+  
+        window.scrollTo(0, 0);  
+    }  
+  
+  
+    function selectCookie(cookieName) {  
+  
+        showSlide('order');  
+  
+        document.getElementById('cookieFlavor').value = cookieName;  
+  
+        document.querySelectorAll('.bottom-nav button').forEach(function(button) {  
+            button.classList.remove('active');  
+        });  
+  
+        document.querySelectorAll('.bottom-nav button')[2].classList.add('active');  
+  
+    }  
+  
+  
+    document.getElementById('checkoutForm').addEventListener('submit', function(event) {  
+  
+        event.preventDefault();  
+  
+        document.getElementById('orderMessage').textContent =  
+            '💗 Thank you! Your sample order has been completed.';  
+  
+        this.reset();  
+  
+    });  
+  
+</script>  </body></html>
